@@ -5,8 +5,13 @@ hanal
 Yet another Korean morphological analysis and part-of-speech tagging system.
 
 
+Closing Project
+---------------
+This project will be closed. Please see [[Closing Comment]].
+
+
 Motivation
-==========
+----------
 
 We need a practical, trainable system.
 
